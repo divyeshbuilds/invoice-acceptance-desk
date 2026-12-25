@@ -1,13 +1,170 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<meta name="description" content="Free invoice acceptance agent for Indian manufacturing suppliers: PO-GRN-invoice checker, acceptance clocks, debit-note recovery, 13-week cash and an approval-first AI agent. No signup, data stays in your browser." />
-<title>Invoice Acceptance Desk — free acceptance-to-cash agent</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b5d56'/%3E%3Ctext x='50' y='68' font-size='54' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3E%E2%82%B9%3C/text%3E%3C/svg%3E" />
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Free invoice acceptance desk for Indian suppliers: AI checker, acceptance clocks, debit-note recovery and cash view. No signup, starts empty, data stays in your browser.">
+<meta property="og:title" content="Invoice Acceptance Desk"><meta property="og:description" content="Invoice accepted. Payment on time. Free AI checker for parked invoices and short-pay.">
+<title>Invoice Acceptance Desk — Invoice accepted. Payment on time.</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b5d56'/%3E%3Ctext x='50' y='68' font-size='54' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Invoice Acceptance Desk","applicationCategory":"BusinessApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
+<style>
+:root{--bg:#071512;--card:#0e2420;--card2:#12302a;--ink:#f2f7f4;--mut:#9fc0b5;--acc:#2ee6a8;--gold:#ffc857;--red:#ff7a7a;--line:#1e4239}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#14532d55,transparent),var(--bg);color:var(--ink)}
+a{color:var(--acc)}button,input,textarea,select{font:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:20px 16px 110px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.logo{font-weight:900;letter-spacing:-.02em}.logo span{color:var(--acc)}
+.pill{border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--mut);font-size:13px}
+.hero{padding:44px 0 22px}.hero h1{font-size:clamp(38px,7vw,72px);line-height:.98;margin:0;letter-spacing:-.04em}.hero h1 em{color:var(--acc);font-style:normal}
+.hero p{color:var(--mut);font-size:18px;max-width:640px}
+.pipe{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}.pipe div{flex:1;min-width:130px;background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:16px}
+.pipe b{display:block;font-size:22px}.pipe small{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;padding:20px}
+.card h3{margin:0 0 8px}.mut{color:var(--mut)} .big{font-size:34px;font-weight:900}
+.btn{background:var(--acc);color:#04231b;border:0;border-radius:14px;padding:14px 20px;font-weight:900;cursor:pointer}
+.btn2{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:12px 16px;cursor:pointer}
+textarea,input,select{width:100%;background:#081c18;color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:13px;margin:6px 0}
+section{display:none}section.on{display:block}
+nav{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;background:#0b211cd9;backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:22px;display:flex;padding:6px;z-index:9}
+nav button{background:none;border:0;color:var(--mut);padding:10px 16px;border-radius:16px;cursor:pointer;font-weight:700}nav button.on{background:var(--acc);color:#04231b}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.risk{font-size:44px;font-weight:900;color:var(--gold)}
+pre{white-space:pre-wrap;background:#081c18;border:1px solid var(--line);border-radius:14px;padding:14px}
+.case{border-top:1px solid var(--line);padding:12px 0}.tag{font-size:12px;border:1px solid var(--line);padding:3px 8px;border-radius:99px;color:var(--mut)}
+@media(max-width:560px){nav button{padding:10px 11px;font-size:14px}.hero{padding-top:26px}}
+</style></head><body><div class="wrap">
+<div class="top"><div class="logo">Invoice <span>Acceptance</span> Desk</div><div class="pill">Free · No signup · Starts empty</div></div>
 
-<link rel="stylesheet" crossorigin href="./assets/app.css"><script type="module" crossorigin src="./assets/app.js"></script></head>
-<body><div id="root"></div></body>
-</html>
+<section id="home" class="on">
+<div class="hero"><h1>Invoice accepted.<br><em>Payment on time.</em></h1>
+<p>Parked invoice, debit note, short-pay — AI checker pehle, follow-up ready, bhejna sirf aapke approval se.</p>
+<div class="row"><button class="btn" onclick="go('ai')">✦ AI se check karo</button><button class="btn2" onclick="go('cases')">Cases dekho</button></div></div>
+<div class="pipe">
+<div><b id="pCases">0</b><small>Open cases</small></div><div><b id="pParked">₹0</b><small>Parked amount</small></div>
+<div><b id="pDebit">₹0</b><small>Debit notes</small></div><div><b id="pRisk">—</b><small>Highest risk</small></div></div>
+<div class="grid">
+<div class="card"><h3>🤖 AI Checker</h3><p class="mut">Invoice ya debit note paste karo. Amount, date, number, reason — sab nikaalega.</p><button class="btn2" onclick="go('ai')">Kholo →</button></div>
+<div class="card"><h3>⏰ Acceptance clock</h3><p class="mut">45-day MSMED clock, due date aur late din — har case par saaf.</p><button class="btn2" onclick="go('cases')">Kholo →</button></div>
+<div class="card"><h3>💰 Cash view</h3><p class="mut">Kitna paisa kahan atka hai, buyer-wise. Koi demo data nahi.</p><button class="btn2" onclick="go('money')">Kholo →</button></div>
+</div></section>
+
+<section id="ai"><div class="hero"><h1>AI <em>Checker</em></h1><p>Text paste karo. Data browser me rehta hai — cloud route aap chuno tabhi jayega.</p></div>
+<div class="card">
+<label class="mut">AI route</label>
+<select id="route"><option value="device">Device AI — instant, offline, free</option>
+<option value="pollinations">Pollinations — free cloud</option>
+<option value="groq">Groq Qwen — apni free key</option></select>
+<input id="groqKey" type="password" placeholder="Groq key (sirf browser me save hogi)" style="display:none">
+<textarea id="aiText" rows="8" placeholder="Invoice / debit note / buyer ka message yahan paste karo…"></textarea>
+<div class="row"><button class="btn" onclick="runAI()">✦ Check karo</button><span class="mut" id="aiStatus"></span></div>
+<p class="mut" style="font-size:13px">Note: server Smart AI is static GitHub Pages build me nahi chalta — Device, Pollinations aur Groq routes yahan kaam karte hain.</p>
+</div><div id="aiOut" style="margin-top:14px"></div></section>
+
+<section id="cases"><div class="hero"><h1><em>Cases</em></h1><p>Har parked invoice, uski clock ke saath.</p></div>
+<div class="card"><h3>Naya case</h3>
+<input id="cBuyer" placeholder="Buyer ka naam"><input id="cInv" placeholder="Invoice number">
+<input id="cAmt" type="number" placeholder="Amount ₹"><input id="cDate" type="date">
+<input id="cReason" placeholder="Park reason (GRN short, quality, rate…)">
+<button class="btn" onclick="addCase()">Case add karo</button></div>
+<div class="card" style="margin-top:14px"><div id="caseList"><p class="mut">Abhi koi case nahi. Upar se pehla add karo — ya AI Checker se save karo.</p></div></div></section>
+
+<section id="money"><div class="hero"><h1><em>Money</em></h1><p>Atka paisa, saaf-saaf.</p></div>
+<div class="grid"><div class="card"><small class="mut">Total parked</small><div class="big" id="mTotal">₹0</div></div>
+<div class="card"><small class="mut">Overdue (45 din+)</small><div class="big" id="mOver" style="color:var(--red)">₹0</div></div>
+<div class="card"><small class="mut">Buyers</small><div class="big" id="mBuyers">0</div></div></div>
+<div class="card" style="margin-top:14px"><h3>Buyer-wise</h3><div id="mList"><p class="mut">Case add karte hi yahan dikhega.</p></div></div></section>
+
+<section id="more"><div class="hero"><h1><em>More</em></h1><p>Baaki desks, ek tap par.</p></div>
+<div class="grid">
+<div class="card"><h3>📤 Export / Import</h3><p class="mut">Apna data JSON me download ya wapas load karo.</p>
+<div class="row"><button class="btn2" onclick="exportData()">Export</button>
+<label class="btn2" style="cursor:pointer">Import<input type="file" accept=".json" hidden onchange="importData(event)"></label></div></div>
+<div class="card"><h3>🗑️ Delete all</h3><p class="mut">Browser ka saara data ek click me saaf.</p><button class="btn2" onclick="wipe()">Sab delete karo</button></div>
+<div class="card"><h3>📚 Free tools</h3><p class="mut">Tesseract.js OCR · Pollinations · Groq Qwen · Device rules. Sab free, koi paywall nahi.</p></div>
+<div class="card"><h3>⚖️ MSMED 45 din</h3><p class="mut">Micro/small supplier ke liye buyer ko 45 din ke andar payment karna hota hai. Clock case par dikhta hai.</p></div>
+</div></section>
+</div>
+<nav>
+<button data-t="home" class="on" onclick="go('home')">🏠 Home</button>
+<button data-t="ai" onclick="go('ai')">✦ AI</button>
+<button data-t="cases" onclick="go('cases')">📁 Cases</button>
+<button data-t="money" onclick="go('money')">💰 Money</button>
+<button data-t="more" onclick="go('more')">⋯ More</button>
+</nav>
+<script>
+const $=id=>document.getElementById(id);
+let cases=JSON.parse(localStorage.getItem('iad_cases')||'[]');
+function save(){localStorage.setItem('iad_cases',JSON.stringify(cases));render()}
+function go(t){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===t));
+document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));window.scrollTo(0,0)}
+const inr=n=>'₹'+Number(n||0).toLocaleString('en-IN');
+function days(d){return d?Math.floor((Date.now()-new Date(d))/864e5):0}
+function render(){
+ $('pCases').textContent=cases.length;
+ const tot=cases.reduce((a,c)=>a+ +c.amount,0);
+ $('pParked').textContent=inr(tot);$('mTotal').textContent=inr(tot);
+ $('mOver').textContent=inr(cases.filter(c=>days(c.date)>45).reduce((a,c)=>a+ +c.amount,0));
+ const buyers={};cases.forEach(c=>buyers[c.buyer]=(buyers[c.buyer]||0)+ +c.amount);
+ $('mBuyers').textContent=Object.keys(buyers).length;
+ $('pRisk').textContent=cases.length?Math.max(...cases.map(c=>Math.min(99,30+days(c.date)))):'—';
+ $('caseList').innerHTML=cases.length?cases.map((c,i)=>`<div class="case"><b>${esc(c.buyer)}</b> <span class="tag">${esc(c.invoice||'')}</span>
+ <div class="mut">${inr(c.amount)} · ${days(c.date)} din purana · 45-day clock: ${Math.max(0,45-days(c.date))} din bache ${days(c.date)>45?'· <b style="color:var(--red)">OVERDUE</b>':''}</div>
+ <div class="mut">${esc(c.reason||'')}</div><button class="btn2" onclick="draft(${i})">Follow-up draft</button>
+ <button class="btn2" onclick="del(${i})">Delete</button><div id="draft${i}"></div></div>`).join('')
+ :'<p class="mut">Abhi koi case nahi. Upar se pehla add karo — ya AI Checker se save karo.</p>';
+ $('mList').innerHTML=Object.keys(buyers).length?Object.entries(buyers).map(([b,a])=>`<div class="case"><b>${esc(b)}</b> — ${inr(a)}</div>`).join(''):'<p class="mut">Case add karte hi yahan dikhega.</p>';
+}
+function esc(s){return String(s||'').replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]))}
+function addCase(){const c={buyer:$('cBuyer').value.trim(),invoice:$('cInv').value.trim(),amount:+$('cAmt').value||0,date:$('cDate').value,reason:$('cReason').value.trim()};
+if(!c.buyer||!c.amount)return alert('Buyer aur amount zaroor bharo');cases.unshift(c);save();go('cases')}
+function del(i){cases.splice(i,1);save()}
+function draft(i){const c=cases[i];const t=`Namaste ${c.buyer} team,\n\nInvoice ${c.invoice||''} (${inr(c.amount)}) ${days(c.date)} din se acceptance par ruka hai${c.reason?' — reason: '+c.reason:''}.\nKripya acceptance status aur payment date confirm karein. MSMED ke tahat 45 din ki seema dhyaan me rakhein.\n\nDhanyavaad.`;
+$('draft'+i).innerHTML=`<pre>${esc(t)}</pre><button class="btn2" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent);this.textContent='Copied ✓'">Copy karo</button> <span class="mut">Bhejna aapke approval se — auto-send nahi.</span>`}
+$('route').onchange=e=>$('groqKey').style.display=e.target.value==='groq'?'block':'none';
+function extract(t){
+ const amt=(t.match(/(?:₹|Rs\.?|INR)\s*([\d,]+(?:\.\d+)?)/i)||t.match(/amount[:\s]*([\d,]+)/i)||[])[1];
+ const inv=(t.match(/(?:invoice|inv)[\s#:.-]*([A-Z0-9\/-]{3,})/i)||[])[1];
+ const po=(t.match(/(?:PO|purchase order)[\s#:.-]*([A-Z0-9\/-]{3,})/i)||[])[1];
+ const dn=(t.match(/(?:debit note|DN)[\s#:.-]*([A-Z0-9\/-]{3,})/i)||[])[1];
+ const gst=(t.match(/\b\d{2}[A-Z]{5}\d{4}[A-Z][A-Z0-9]Z[A-Z0-9]\b/)||[])[0];
+ const date=(t.match(/\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}[\/-]\d{1,2}[\/-]\d{2,4}\b/)||[])[0];
+ const reason=/quality|reject/i.test(t)?'Quality rejection':/short|grn/i.test(t)?'GRN / quantity short':/rate|price/i.test(t)?'Rate difference':/damage/i.test(t)?'Damage':'Acceptance pending';
+ const amount=amt?+amt.replace(/,/g,''):0;
+ const risk=Math.min(95,35+(amount>100000?25:amount>25000?15:5)+(/debit|reject|short/i.test(t)?25:0));
+ return{amount,invoice:inv||'',po:po||'',debit:dn||'',gstin:gst||'',date:date||'',reason,risk};
+}
+function showAI(r,note){
+ const en=`Dear Sir/Madam,\n\nRegarding invoice ${r.invoice||'(number)'}${r.debit?', debit note '+r.debit:''} of ${inr(r.amount)} — reason noted: ${r.reason}.\nPlease confirm acceptance and the payment date. We will share any supporting document you need.\n\nRegards`;
+ const hi=`Namaste,\n\nInvoice ${r.invoice||''} (${inr(r.amount)}) ke baare me — reason: ${r.reason}.\nKripya acceptance aur payment date confirm karein. Jo document chahiye, hum bhej denge.\n\nDhanyavaad`;
+ $('aiOut').innerHTML=`<div class="card"><div class="row"><div><small class="mut">Risk score</small><div class="risk">${r.risk}/100</div></div>
+ <div class="mut">${note||''}<br>Amount <b style="color:var(--ink)">${inr(r.amount)}</b> · Invoice ${esc(r.invoice||'—')} · PO ${esc(r.po||'—')}<br>Debit ${esc(r.debit||'—')} · GSTIN ${esc(r.gstin||'—')} · Date ${esc(r.date||'—')}<br>Reason: ${esc(r.reason)}</div></div>
+ <p><b>Next action:</b> ${r.risk>70?'Aaj hi buyer ko likho, evidence pack taiyaar rakho.':'Polite follow-up bhejo, 3 din me reply na aaye to escalate karo.'}</p>
+ <h3>Email draft (English)</h3><pre>${esc(en)}</pre><h3>WhatsApp draft (Hindi)</h3><pre>${esc(hi)}</pre>
+ <div class="row"><button class="btn" onclick='saveAI(${JSON.stringify(r)})'>Case me save karo</button>
+ <span class="mut">Copy karke bhejo — auto-send nahi hota.</span></div></div>`;
+}
+function saveAI(r){cases.unshift({buyer:'Buyer (naam badlo)',invoice:r.invoice,amount:r.amount,date:new Date().toISOString().slice(0,10),reason:r.reason});save();go('cases')}
+async function runAI(){
+ const t=$('aiText').value.trim();if(!t)return alert('Pehle text paste karo');
+ const route=$('route').value;$('aiStatus').textContent='Check ho raha hai…';
+ const base=extract(t);
+ try{
+  if(route==='pollinations'){
+   const res=await fetch('https://text.pollinations.ai/',{method:'POST',headers:{'Content-Type':'application/json'},
+   body:JSON.stringify({messages:[{role:'user',content:'Extract invoice amount, invoice no, PO, debit note, GSTIN, date, park reason from this text as short lines. Text: '+t.slice(0,3000)}]})});
+   const txt=await res.text();showAI(base,'Pollinations free cloud: '+txt.slice(0,220));
+  }else if(route==='groq'){
+   const key=$('groqKey').value.trim()||localStorage.getItem('iad_groq')||'';
+   if(!key)throw new Error('Groq key daalo');
+   localStorage.setItem('iad_groq',key);
+   const res=await fetch('https://api.groq.com/openai/v1/chat/completions',{method:'POST',
+   headers:{'Content-Type':'application/json',Authorization:'Bearer '+key},
+   body:JSON.stringify({model:'qwen/qwen3-32b',messages:[{role:'user',content:'Extract invoice amount, numbers, date, reason, risk 0-100 as short lines: '+t.slice(0,3000)}]})});
+   const j=await res.json();showAI(base,'Groq Qwen: '+(j.choices?.[0]?.message?.content||'').slice(0,220));
+  }else showAI(base,'Device AI — offline, instant.');
+ }catch(e){showAI(base,'Cloud route fail hua, Device AI result dikha raha hu.')}
+ $('aiStatus').textContent='';
+}
+function exportData(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(cases,null,2)],{type:'application/json'}));a.download='invoice-desk-cases.json';a.click()}
+function importData(e){e.target.files[0].text().then(t=>{cases=JSON.parse(t);save();alert('Import ho gaya ✓')})}
+function wipe(){if(confirm('Saara data delete karein?')){cases=[];localStorage.removeItem('iad_groq');save()}}
+render();
+</script></body></html>
